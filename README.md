@@ -1,5 +1,5 @@
 ## Hi there 👋 I'am Safwan Idris
-### Systems programmer | 0x10-Year-old | C Enthusiast
+### Systems programmer | 0x10-Year-old | Kind of a nerd
 
 ### 📟 About Me
 - **Focus:** Systems programming / Low-level softwear.
